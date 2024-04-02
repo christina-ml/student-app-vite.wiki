@@ -31,6 +31,7 @@ inside `src` folder:
 npm install sass
 ```
 Update `.css` files to `.scss`
+
 [Install SASS](https://sass-lang.com/install/)
 
 # 4. Env variables
