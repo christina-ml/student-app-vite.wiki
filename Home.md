@@ -10,3 +10,7 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 - [TypeScript](https://www.typescriptlang.org/)
 
 # 1. Project Setup
+
+# 2. StudentList Component
+
+# 3. StudentCard Component
