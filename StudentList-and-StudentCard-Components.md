@@ -6,6 +6,8 @@
 
 # 2. StudentList
 - In the `studentList` folder, create `StudentList.tsx` and `StudentList.scss`
+- Add import in the `.tsx` file for `.scss` file
 
 # 3. StudentCard
 - In the `studentCard` folder, create `StudentCard.tsx` and `StudentCard.scss`
+- Add import in the `.tsx` file for `.scss` file
