@@ -25,3 +25,18 @@ inside `src` folder:
 - delete `assets` folder with `react.svg` inside of it
 - remove all css in `App.css` and `index.css`
 - in `App.tsx` remove starter code and imports
+
+# 3. Install SASS/SCSS
+```node
+npm install sass
+```
+Update `.css` files to `.scss`
+
+# 4. Env variables
+- Add `.env` file to `.gitignore`
+- Add your backend API url to `.env` file. It should look something like this:
+```node
+VITE_API_URL = https://backendAPI...
+```
+
+[Env Variables](https://vitejs.dev/guide/env-and-mode)
