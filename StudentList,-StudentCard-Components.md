@@ -22,3 +22,18 @@
 - Add interface types for `Student` and `StudentCard`
 - Comment out grades for now, since API does not have grades.
 - Add SCSS styling
+
+# 4. Fonts and Colors
+### Fonts
+- Add the `Raleway` font to `index.scss`
+
+### Colors
+- Add a `designUtils` folder as a child of `src` folder. It will be a sibling of the `components` folder.
+- Add file called `_colors.scss` inside `designUtils`
+- Add your custom scss variables, to set the colors you will use throughout the app in `_colors.scss`
+
+[SCSS Color Variables](https://htmlcolorcodes.com/tutorials/scss-color-variables/)
+
+- Import `_colors.scss` into `App.scss` and update colors.
+- Import `_colors.scss` into `StudentList.scss` and update colors.
+- Import `_colors.scss` into `StudentCard.scss` to use later.
