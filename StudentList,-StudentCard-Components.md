@@ -37,3 +37,6 @@
 - Import `_colors.scss` into `App.scss` and update colors.
 - Import `_colors.scss` into `StudentList.scss` and update colors.
 - Import `_colors.scss` into `StudentCard.scss` to use later.
+
+# 5. StudentCard update
+- Add classNames to `StudentCard.tsx`, Add `.scss` styling
