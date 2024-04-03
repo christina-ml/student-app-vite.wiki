@@ -14,3 +14,8 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 # 2. StudentList Component
 
 # 3. StudentCard Component
+
+# 4. Fonts and Colors
+
+# 5. SearchBar Component
+## Testing
