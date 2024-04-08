@@ -18,4 +18,9 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 # 4. Fonts and Colors
 
 # 5. SearchBar Component
+- Add SearchBar component to StudentList component
 ## Testing
+- [Vitest](https://vitest.dev/)
+
+# 6. StudentCard Component: Grades
+- [React-Icons](https://react-icons.github.io/react-icons/)
