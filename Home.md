@@ -24,3 +24,10 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 
 # 6. StudentCard Component: Grades
 - [React-Icons](https://react-icons.github.io/react-icons/)
+- Toggle button to show/hide grades
+
+# 7. React Routing
+- Add routes to show all students, and students by their ID
+
+# 8. Student Details Page Component
+- Show details for each student
