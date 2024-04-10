@@ -30,7 +30,7 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 - Add routes to show all students, and students by their ID
 - Show details for each student
 
-# 8. Re-organize code, remove SearchBar, Add Tags
+# 8. Re‐organize code, remove SearchBar, add SingleTextInput, Add Tags
 - Delete `SearchBar.tsx` component.
 - Add `SingleTextInput.tsx` component: This is similar to the existing `SearchBar.tsx` component that was just deleted.
 - Add scss from `SearchBar.scss` to `SingleTextInput.scss`, removing `width: 93%`
