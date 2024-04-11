@@ -30,21 +30,4 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 - Add routes to show all students, and students by their ID
 - Show details for each student
 
-# 8. Re‐organize code, remove SearchBar, add SingleTextInput, Add Tags
-- Delete `SearchBar.tsx` component.
-- Add `SingleTextInput.tsx` component: This is similar to the existing `SearchBar.tsx` component that was just deleted.
-- Add scss from `SearchBar.scss` to `SingleTextInput.scss`, removing `width: 93%`
-- Move test folder and rename `SearchBar.test.tsx` to `SingleTextInput.test.tsx`. File renamed without changes.
-- In `StudentCard.tsx` import `SingleTextInput.test.tsx`:
-  - Add `grades = []` to deconstructed props
-  - Add state for `tags, setTags`
-  - Add state for `tag, setTag`
-  - Show `tags` in TSX
-  - Add `SingleTextInput` in a div underneath the tags
-- In `StudentCard.scss`
-  - Add SCSS styling for `tagCollection` and `tag`
-- In `StudentList.tsx`
-  - Replace import for `SearchBar` with `SingleTextInput`
-  - Add `SingleTextInput` inside the TSX above the `filteredStudents.map()`
-- In `designUtils/_colors.scss`
-  - Update colors for `$background-gray` and `$tab-background`
+# 8. Re‐organize code, add SingleTextInput, remove SearchBar, Add Tags,  update components
