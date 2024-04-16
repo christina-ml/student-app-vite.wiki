@@ -36,4 +36,4 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 - Fetch student grades, add loading state
 - Add loading state for for student view
 
-# 10. NavBar Layout
+# 10. Navbar Layout
