@@ -38,10 +38,10 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 
 # 10. Navbar Layout
 
-# 11. Misc changes
+# 11. Add trash can to `StudentCard.tsx`
 In `StudentCard.tsx`:
-- Change className `studentCard__toggleIcons` to `studentCard__actionItems`
 - Add trash can icon from React-Icons, wrap tags inside of a container with className `studentCard__tagCollectionRow`
+- Change className `studentCard__toggleIcons` to `studentCard__actionItems`
 
 In `App.tsx`:
 - Add a container div with className `pageContainer`
