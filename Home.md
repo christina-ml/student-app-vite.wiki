@@ -32,4 +32,6 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 
 # 8. Re‐organize code, add SingleTextInput, remove SearchBar, Add Tags,  update components
 
-# 9. Fetch student grades, add loading state
+# 9. Add Loading States
+- Fetch student grades, add loading state
+- Add loading state for for student view
