@@ -9,6 +9,16 @@ The goal of this app is to build a Student App frontend using Vite and TypeScrip
 - [Vite](https://vitejs.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
 
+## Imports
+To keep imports organized, it will be in this format:
+```node
+// react
+// components
+// Material UI
+// React-Icons
+// styling
+```
+
 # 1. Project Setup
 
 # 2. StudentList Component
