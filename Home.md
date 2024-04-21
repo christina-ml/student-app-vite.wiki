@@ -57,3 +57,20 @@ To keep imports organized, it will be in this format:
 - Material UI: Alert and Snackbar
 
 # 13. Navigation, Rename StudentUpdateForm, add pages for About, Contact, Home
+
+# 14. Update Navbar, Add email to `StudentForm.tsx`, Mobile Styling
+## Update Navbar
+- Update `Navbar.tsx`
+- Update SCSS styling, set Navbar width to max of 800px.
+
+## Add email to `StudentForm.tsx`
+- Add Email field to `StudentForm.tsx`
+- Update SCSS styling for grid
+
+## Mobile Styling
+- add mobile styling for `NavigationButton.scss`
+- add padding in mobile styling for `App.scss`
+
+# 15. SearchBar
+
+# 16. Make Navbar menu collapse on page change, refactor navigation
