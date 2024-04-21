@@ -56,21 +56,4 @@ To keep imports organized, it will be in this format:
 - Student Update Form
 - Material UI: Alert and Snackbar
 
-# 13. Navigation and new pages
-- Create `AddStudentPage.tsx` page
-- In `App.tsx` add routes for these pages
-  - `AddStudentPage`
-  - About/Contact/Home pages
-- Add `NavigationButton.tsx` component, `NavigationButton.scss` for SCSS styling
-- `StudentUpdateForm.tsx`
-  - Can be renamed to `StudentForm.tsx`, test file can be renamed to `StudentForm.test.tsx`
-    - Fix import for `StudentForm.tsx` on `StudentDetailPage.tsx`
-  - PUT request for updating a student
-  - SCSS styling
-- Minor changes to `StudentList.scss`
-- Add Link tag to logo `Navbar.tsx`, SCSS styling
-
-- Create Pages for About, Contact, Home
-  - `About.tsx` Page
-  - `Contact.tsx` Page
-  - `Home.tsx` Page
+# 13. Navigation, Rename StudentUpdateForm, add pages for About, Contact, Home
