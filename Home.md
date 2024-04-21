@@ -64,6 +64,7 @@ To keep imports organized, it will be in this format:
 - Add `NavigationButton.tsx` component, `NavigationButton.scss` for SCSS styling
 - `StudentUpdateForm.tsx`
   - Can be renamed to `StudentForm.tsx`, test file can be renamed to `StudentForm.test.tsx`
+    - Fix import for `StudentForm.tsx` on `StudentDetailPage.tsx`
   - PUT request for updating a student
   - SCSS styling
 - Minor changes to `StudentList.scss`
