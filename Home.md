@@ -50,12 +50,8 @@ To keep imports organized, it will be in this format:
 
 # 11. Add trash can to `StudentCard.tsx`
 
-# 12. Material UI
+# 12. Material UI, Dialog Box, Student Update Form
 - Install Material UI
-
-# 13. Dialog Box
 - Create `DialogBox.tsx` component to confirm delete student
-- Delete student functionality in `StudentCard.tsx`
-- Redirect to homepage after using `useNavigate`
 - Student Update Form
 - Material UI: Alert and Snackbar
