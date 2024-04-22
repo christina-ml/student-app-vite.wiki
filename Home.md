@@ -63,6 +63,6 @@ To keep imports organized, it will be in this format:
 ## Add email to `StudentForm.tsx`
 ## Mobile Styling
 
-# 15. SearchBar
-
-# 16. Make Navbar menu collapse on page change, refactor navigation
+# 15. Navbar menu collapse, refactor navigation. Add a new SearchBar.tsx component
+- Navbar menu collapse, refactor navigation
+- Add a new SearchBar.tsx component
