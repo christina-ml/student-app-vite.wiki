@@ -71,3 +71,10 @@ To keep imports organized, it will be in this format:
 - Build out `Contact.tsx` page.
 - Add `Contact.scss`
 - Add SCSS styling, make responsive for small screen sizes.
+
+# 15. Email Validation, Tags
+# Email Validation
+- Add email validation for student form
+
+# Tags
+- Add Tag field for student card
