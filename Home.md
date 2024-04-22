@@ -21,48 +21,48 @@ To keep imports organized, it will be in this format:
 
 # 1. Project Setup
 
-# 2. StudentList Component
+# 2a. StudentList Component
 
-# 3. StudentCard Component
+# 2b. StudentCard Component
 
-# 4. Fonts and Colors
+# 2c. Fonts and Colors
 
-# 5. SearchBar Component
+# 3. SearchBar Component
 - Add SearchBar component to StudentList component
 ## Testing
 - [Vitest](https://vitest.dev/)
 
-# 6. StudentCard Component: Grades
+# 4. StudentCard Component: Grades
 - [React-Icons](https://react-icons.github.io/react-icons/)
 - Toggle button to show/hide grades
 
-# 7. React Routing, Student Details Page Component
+# 5. React Routing, Student Details Page Component
 - Add routes to show all students, and students by their ID
 - Show details for each student
 
-# 8. Re‐organize code, add SingleTextInput, remove SearchBar, Add Tags,  update components
+# 6. Re‐organize code, add SingleTextInput, remove SearchBar, Add Tags,  update components
 
-# 9. Add Loading States
+# 7. Add Loading States
 - Fetch student grades, add loading state
 - Add loading state for for student view
 
-# 10. Navbar Layout
+# 8. Navbar Layout
 
-# 11. Add trash can to `StudentCard.tsx`
+# 9. Add trash can to `StudentCard.tsx`
 
-# 12. Material UI, Dialog Box, Student Update Form
+# 10. Material UI, Dialog Box, Student Update Form
 - Install Material UI
 - Create `DialogBox.tsx` component to confirm delete student
 - Student Update Form
 - Material UI: Alert and Snackbar
 
-# 13. Navigation, Rename StudentUpdateForm, add pages for About, Contact, Home
+# 11. Rename StudentUpdateForm. Create pages for About, Contact, Home. Navigation
 
-# 14. Update Navbar, Add email to `StudentForm.tsx`, Mobile Styling
+# 12. Update Navbar, Add email to `StudentForm.tsx`, Mobile Styling
 ## Update Navbar
 ## Add email to `StudentForm.tsx`
 ## Mobile Styling
 
-# 15. Navbar menu collapse, refactor navigation. Add a new SearchBar.tsx component
+# 13. Navbar menu collapse, refactor navigation. Add a new SearchBar.tsx component
 - Navbar menu collapse, refactor navigation
 - Add a new SearchBar.tsx component
