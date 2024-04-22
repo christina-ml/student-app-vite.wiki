@@ -66,3 +66,8 @@ To keep imports organized, it will be in this format:
 # 13. Navbar menu collapse, refactor navigation. Add a new SearchBar.tsx component
 - Navbar menu collapse, refactor navigation
 - Add a new SearchBar.tsx component
+
+# 14. Contact page
+- Build out `Contact.tsx` page.
+- Add `Contact.scss`
+- Add SCSS styling, make responsive for small screen sizes.
