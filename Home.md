@@ -73,8 +73,8 @@ To keep imports organized, it will be in this format:
 - Add SCSS styling, make responsive for small screen sizes.
 
 # 15. Email Validation, Tags
-# Email Validation
+## Email Validation
 - Add email validation for student form
 
-# Tags
+## Tags
 - Add Tag field for student card
