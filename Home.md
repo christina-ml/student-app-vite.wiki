@@ -19,6 +19,9 @@ To keep imports organized, it will be in this format:
 // styling
 ```
 
+# Overview
+Below is an overview of the steps to create the Student App. Check out the Pages in this Wiki for each heading for more details.
+
 # 1. Project Setup
 
 # 2a. StudentList Component
