@@ -79,4 +79,5 @@ To keep imports organized, it will be in this format:
 
 # 16. TO DO
 - Fix backend API to have grades
+  - Put correct API url into the `.env` file
 - Test that it works for all CRUD operations
