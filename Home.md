@@ -77,7 +77,7 @@ To keep imports organized, it will be in this format:
 ## Tags
 ## Clean up code
 
-# 16. Types folder
+# 16. Types folder - Export/Import Student type
 The Student type is used multiple times throughout the app. Avoid repetitive typing of the Student type.
 - In `utils` folder, make a `Types.tsx` file
 - Export the Student type
