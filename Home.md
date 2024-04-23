@@ -74,7 +74,5 @@ To keep imports organized, it will be in this format:
 
 # 15. Email Validation, Tags
 ## Email Validation
-- Add email validation for student form
-
 ## Tags
-- Add Tag field for student card
+# Clean up code
