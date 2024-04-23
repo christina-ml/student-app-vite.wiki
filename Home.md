@@ -77,7 +77,13 @@ To keep imports organized, it will be in this format:
 ## Tags
 ## Clean up code
 
-# 16. TO DO
+# 16. Types folder
+The Student type is used multiple times throughout the app. Avoid repetitive typing of the Student type.
+- In `utils` folder, make a `Types.tsx` file
+- Export the Student type
+- Import the Student type into every file using the Student type, to replace it.
+
+# 17. TO DO
 - Fix backend API to have grades
   - Put correct API url into the `.env` file
 - Test that it works for all CRUD operations
