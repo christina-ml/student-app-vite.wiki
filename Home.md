@@ -76,3 +76,7 @@ To keep imports organized, it will be in this format:
 ## Email Validation
 ## Tags
 ## Clean up code
+
+# 16. TO DO
+- Fix backend API to have grades
+- Test that it works for all CRUD operations
