@@ -20,7 +20,7 @@ To keep imports organized, it will be in this format:
 ```
 
 # Overview
-Below is an overview of the steps to create the Student App. Check out the Pages in this Wiki for each heading for more details.
+Below is an overview of the steps to create the Student App. Check out the `Pages` in this Wiki for each heading for more details.
 
 # 1. Project Setup
 
