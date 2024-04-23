@@ -72,7 +72,7 @@ To keep imports organized, it will be in this format:
 - Add `Contact.scss`
 - Add SCSS styling, make responsive for small screen sizes.
 
-# 15. Email Validation, Tags
+# 15. Email Validation, Tags, Clean up code
 ## Email Validation
 ## Tags
-# Clean up code
+## Clean up code
